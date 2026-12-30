@@ -1,0 +1,14 @@
+# React
+node_modules/
+dist/
+
+# .NET
+bin/
+obj/
+
+# Database credentials
+CandidateSearch.Api/appsettings.json
+CandidateSearch.Api/appsettings.Development.json
+
+# IDE
+.vscode/
